@@ -78,9 +78,9 @@ Set them up from the bot's panel, or just ask the bot in chat.
 
 ## Make it yours
 
-Fifteen themes, each with a moving background: a neon horizon, a hyperdrive jump, an ASCII campfire, a Game of Life colony, fireflies, a signal tunnel, a rainy window, northern lights, a particle city and more. You can also use your own image. Animation pauses when the window is hidden and follows your reduced-motion setting.
+Thirteen themes and fifteen moving backgrounds: a rotating ASCII planet, a spinning donut, demo-scene fire, a moonlit sea, metaballs, digital rain, a neon horizon, a hyperdrive jump, a particle city and more. Draw the ASCII ones as a dot matrix, halftone, glowing phosphor, full color or drifting particles, pick any accent and app color, or use your own image. Animation pauses when the window is hidden and follows your reduced-motion setting.
 
-<p align="center"><img src="assets/shots/backgrounds.webp" alt="Eight of the animated backgrounds: neon horizon, hyperdrive, ASCII campfire, life colony, fireflies, signal tunnel, rainy window and northern lights" width="100%"></p>
+<p align="center"><img src="assets/shots/backgrounds.webp" alt="Eight of the moving backgrounds: an ASCII planet as a dot matrix, a halftone spinning donut, ASCII fire, a moonlit sea, metaballs as particles, halftone digital rain, a neon horizon and a hyperdrive jump" width="100%"></p>
 
 ## Get started
 
