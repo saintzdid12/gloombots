@@ -3,7 +3,7 @@
 <h1>GloomBots</h1>
 
 <p><b>A team of AI bots that live on your PC, in your cloud and in Discord.</b><br>
-Each bot has its own job, memory and computer, and runs on the Claude or ChatGPT plan you already pay for.</p>
+Each bot has one job, its own memory and its own computer, and runs on the Claude or ChatGPT plan you already pay for.</p>
 
 <p>
 <a href="https://github.com/saintzdid12/gloombots/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
@@ -17,66 +17,76 @@ Each bot has its own job, memory and computer, and runs on the Claude or ChatGPT
 
 <br>
 
-<p align="center"><img src="assets/shots/home-noir.webp" alt="The GloomBots home screen: the bot team stands along the bottom over the animated particle city background" width="100%"></p>
+<p align="center"><img src="assets/shots/home.webp" alt="The GloomBots home screen: the bot team stands along the bottom over the animated particle city background" width="100%"></p>
 
-## What it is
+<p align="center"><img src="assets/shots/home-crew.gif" alt="Hovering across the home screen: each bot leans in, and a speech bubble shows its mood" width="78%"><br><sub>Working bots bob, sleeping ones doze, and the one that needs you says so.</sub></p>
 
-GloomBots is a Windows app where your AI helpers are contacts. Make a bot, give it one job in plain words, and message it like a coworker. It works on a computer of its own, keeps notes on how you like things done, and stops to ask when something needs you.
+## A bot that builds bots
 
-Your bots run on your own model sign-in. Chats, files and memory stay on your PC, or on a server you choose. Link Discord and the same bot answers your DMs and mentions there.
+Tell **Patch** the job in one sentence. It asks at most a couple of questions, checks whether a ready-made bot already fits, then builds one that does exactly that job. Every bot it makes has a written list of what it must never do. It also gets only the skills its job uses, and any tools it doesn't need are switched off: a chat-only bot gets no computer, and a writer gets no terminal.
 
-<p align="center"><img src="assets/shots/home-crew.gif" alt="Hovering across the home screen: each bot leans in, and a speech bubble shows its mood" width="78%"><br><sub>The home screen. Bots that are working bob, sleeping ones doze, and the one that needs you says so.</sub></p>
+<p align="center"><img src="assets/shots/patch.webp" alt="New bot, with Patch pinned at the top: Not sure what you need? Let Patch build it" width="100%"></p>
 
-## What bots can do
+## A bot that reviews the others
+
+Make **Warden** your approval reviewer. When another bot asks to do something, Warden looks first and lets the plainly safe work through, like running tests or editing files in its own folder. Anything that sends, pays, deletes, touches a password or changes a setting still comes to you. Warden can't say no for you, and its rules are just its instructions, so you edit them in plain words.
+
+## Bots that get better on their own
+
+Give any bot a **weekly checkup**. It reads its own chats from the past week, finds what went wrong more than once, and fixes it: a fact goes to its memory, a procedure it keeps fumbling becomes a skill. A change to its instructions waits for your yes.
+
+## Bots that wake up when something happens
+
+Routines aren't only on a timer. A bot can start work:
+
+- **on a schedule**: every weekday at 8, or once a week on Friday;
+- **when something happens in an app**: a new email from a client, a new GitHub issue, a form answer;
+- **when another app calls it**: a private link for CI, your store, Zapier or your own scripts;
+- **when your AI limit resets**, to finish what it was doing.
+
+Set them up from the bot's panel, or just ask the bot in chat.
+
+<p align="center"><img src="assets/shots/routines.webp" alt="Rivet's routines: a nightly check, a CI webhook, and the Add a routine menu" width="56%"></p>
+
+## Share a bot as a link
+
+**Copy template link** turns any bot into a link. Anyone with GloomBots pastes it into New bot and gets a bot set up the same way: look, instructions, skills, schedules (paused) and tool limits. Its memory, chats, files, logins and connected accounts never leave your PC, and anything that looks like a key or password is blanked out of the link.
+
+<p align="center"><img src="assets/shots/shared.webp" alt="New bot filled in from a pasted template link, marked Shared with you" width="100%"></p>
+
+## And under the hood
 
 | | |
 | --- | --- |
-| **Work on their own computer** | On a cloud workspace, bots get a desktop with a real browser. They read pages by their structure and only take a screenshot when they need to see something, so tasks stay quick and cheap. |
-| **Keep one conversation going** | Each conversation is one continuous thread. Switch a bot from Claude to ChatGPT mid-task and it carries the conversation over. |
-| **Answer on Discord** | Link your Discord once. DM your bot or mention it in a server and it replies with your own model and account. |
-| **Run on a schedule** | Ask once and it becomes a routine: every weekday at 8, every two hours, or when a webhook arrives. |
-| **Ask before the risky stuff** | Questions come to you as a card you answer in one tap. You choose how much each bot may do alone. |
-| **Remember you** | Every bot keeps notes you can read and edit. |
-| **Work together** | Put bots in a room and they report in and hand work to each other. |
-
-## Chat and rooms
+| **Switch models mid-conversation** | Move a bot from Claude to ChatGPT halfway through a task and it carries the conversation over. |
+| **A computer that doesn't burn tokens** | On a cloud workspace, bots read pages by their structure and only take a screenshot when they need to look. |
+| **Discord built in** | Link once. DM your bot or mention it in a server and it answers with your own model. |
+| **A cloud for your friends** | Send an invite link and each friend gets a private workspace on your server. |
+| **A vault bots can't read** | Save a login once. Bots type it in or hand it to a tool without ever seeing it. |
+| **Rooms** | Put bots in one thread and they report in and hand work to each other. |
 
 <table>
 <tr>
 <td width="50%"><img src="assets/shots/chat-nova.webp" alt="Nova answers a price question with a table, the script it ran and a CSV file"></td>
-<td width="50%"><img src="assets/shots/chat-quill.webp" alt="Quill drafts a holiday email and asks which subject line to use, with three choices"></td>
+<td width="50%"><img src="assets/shots/room.webp" alt="The Shop standup room: Nova, Quill, Rivet and Echo each report in"></td>
 </tr>
 <tr>
 <td><sub><b>Real answers.</b> Nova compares prices, shows its work and hands over the CSV.</sub></td>
-<td><sub><b>Questions as cards.</b> Quill asks which subject line to send.</sub></td>
-</tr>
-<tr>
-<td><img src="assets/shots/room.webp" alt="The Shop standup room: Nova, Quill, Rivet and Echo each report in"></td>
-<td><img src="assets/shots/panel.webp" alt="Nova's panel: routines, conversations, model, computer, files, memory and skills"></td>
-</tr>
-<tr>
 <td><sub><b>Rooms.</b> Four bots give a standup in one thread.</sub></td>
-<td><sub><b>The bot panel.</b> Routines, model, computer, files, memory and skills.</sub></td>
 </tr>
 </table>
 
-## Make a bot
-
-Pick a body, eyes and color, then start from one of 118 ready-made jobs or write your own instructions. Ready-made bots come with the skills and starting notes for their job. Their routines are included too, switched off until you turn them on.
-
-<p align="center"><img src="assets/shots/newbot.webp" alt="Create new bot: mascot styles, eyes, colors and a grid of templates" width="100%"></p>
-
 ## Make it yours
 
-Seven themes and a set of animated backgrounds: particle city, northern lights, digital rain, ASCII tides, a withering garden, Christmas night and more. You can also use your own image. Motion stops when the window is hidden and respects reduced-motion settings.
+Fifteen themes, each with a moving background: a neon horizon, a hyperdrive jump, an ASCII campfire, a Game of Life colony, fireflies, a signal tunnel, a rainy window, northern lights, a particle city and more. You can also use your own image. Animation pauses when the window is hidden and follows your reduced-motion setting.
 
-<p align="center"><img src="assets/themes.png" alt="Four backgrounds: particle city, northern lights, digital rain and Christmas night" width="100%"></p>
+<p align="center"><img src="assets/shots/backgrounds.webp" alt="Eight of the animated backgrounds: neon horizon, hyperdrive, ASCII campfire, life colony, fireflies, signal tunnel, rainy window and northern lights" width="100%"></p>
 
 ## Get started
 
 1. [Download the latest installer](https://github.com/saintzdid12/gloombots/releases/latest) (`GloomBots-x.y.z-setup.exe`) and run it.
 2. Sign in to your own Claude or ChatGPT account inside the app. Usage counts against your own plan.
-3. Pick a bot from the home screen and give it a job.
+3. Press **Have Patch build one**, or pick a ready-made bot.
 
 **Joining a friend's cloud.** Open **Connect a server → Invite to cloud** and paste the invite link you were sent. You get a private workspace; nobody else sees your bots or accounts.
 
